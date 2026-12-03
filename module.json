@@ -1,0 +1,53 @@
+{
+  "id": "cyberpunk-netrunner-hud",
+  "title": "Netrunner HUD — Cyberpunk RED (v14 / pt-BR)",
+  "description": "HUD compartilhado de Netrunning para Cyberpunk RED – CORE no Foundry VTT v14 (com suporte completo a Português do Brasil). Adaptado e mantido por Thiago Siebert; baseado no projeto original MIT de agnasci.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Thiago Siebert (Adaptação Foundry VTT v14, Suporte pt-BR e Manutenção)",
+      "url": "https://github.com/thiagosiebert/fvtt-cpr-netrunner-hud-v14"
+    },
+    {
+      "name": "Nota: Baseado no projeto original v12 por agnasci (Licença MIT)",
+      "url": "https://github.com/agnasci/cyberpunk-netrunner-hud"
+    }
+  ],
+  "url": "https://github.com/thiagosiebert/fvtt-cpr-netrunner-hud-v14",
+  "manifest": "https://github.com/thiagosiebert/fvtt-cpr-netrunner-hud-v14/releases/latest/download/module.json",
+  "download": "https://github.com/thiagosiebert/fvtt-cpr-netrunner-hud-v14/releases/latest/download/module.zip",
+  "bugs": "https://github.com/thiagosiebert/fvtt-cpr-netrunner-hud-v14/issues",
+  "license": "LICENSE",
+  "readme": "README.md",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {
+          "verified": "1.0.4"
+        }
+      }
+    ]
+  },
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/netrunner-hud.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
+  "socket": true
+}
